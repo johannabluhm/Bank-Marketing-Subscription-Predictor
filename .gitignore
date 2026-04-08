@@ -52,5 +52,5 @@ env/
 # Logs
 *.log
 
-# Model artifacts (if you do not want to commit large files)
-# bank_marketing_pro/models/
+# Model artifacts (do not commit large binary model files)
+bank_marketing_pro/models/*.joblib

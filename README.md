@@ -63,7 +63,3 @@ Contribuição e CI
   `pytest` em PRs/push para `main`.
 - Consulte `doc.md` para instruções detalhadas, design e decisões.
 
-Contato
-
-Se quiser que eu gere o `Dockerfile` real no repositório ou adicione um job
-de CI que construa e teste a imagem, diga e eu adiciono.

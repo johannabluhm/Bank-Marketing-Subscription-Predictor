@@ -16,6 +16,14 @@ Arquivos importantes
 
 Comandos rápidos (PowerShell)
 
+O jeito mais recomendado e automático de rodar todos os passos (setup, treino, testes e API) é executando:
+
+```powershell
+.\run_all.ps1
+```
+
+Caso prefira rodar passo a passo manualmente:
+
 1) Criar e ativar venv
 
 ```powershell

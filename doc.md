@@ -53,7 +53,15 @@ Bank Marketing.
 
  ## Executando localmente
 
- 1. Criar e ativar um ambiente virtual (PowerShell):
+A forma mais rápida de executar todo o pipeline (criar ambiente, instalar dependências, treinar modelo, rodar testes e subir a API) é através do script unificado na raiz do repositório:
+
+```powershell
+.\run_all.ps1
+```
+
+### Execução manual (passo a passo)
+
+1. Criar e ativar um ambiente virtual (PowerShell):
 
  ```powershell
  python -m venv .venv
